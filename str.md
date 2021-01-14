@@ -4,12 +4,12 @@ Welcome on the nixt standard library "str" wiki page
 
 ## str:substr
 
-@n: str:substr
-@d: Gets a substring from str
-@p: str -> the string to process
-@p: s -> the starting index
-@p: e -> the ending index
-@r: string
+- @n: str:substr
+- @d: Gets a substring from str
+- @p: str -> the string to process
+- @p: s -> the starting index
+- @p: e -> the ending index
+- @r: string
 
 ### Example:
 
@@ -20,11 +20,11 @@ Welcome on the nixt standard library "str" wiki page
 
 ## str:split
 
-@n: str:split
-@d: Splits a string on a delimiter
-@p: str -> The string to process
-@p: d -> The delimiter to split the string on
-@r: list
+- @n: str:split
+- @d: Splits a string on a delimiter
+- @p: str -> The string to process
+- @p: d -> The delimiter to split the string on
+- @r: list
 
 ### Example:
 
@@ -35,10 +35,10 @@ Welcome on the nixt standard library "str" wiki page
 
 ## str:cat
 
-@n: str:cat
-@d: Concatenates elements into a string
-@p: *args -> the elements to concatenate
-@r: string
+- @n: str:cat
+- @d: Concatenates elements into a string
+- @p: *args -> the elements to concatenate
+- @r: string
 
 ## Example:
 
