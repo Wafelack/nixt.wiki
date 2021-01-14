@@ -91,5 +91,5 @@ Welcome on the nixt standard library "math" wiki page
 
 # Constants
 
-## math:EULER -> the euler constant (~ 2.178)
-## math:PI -> Pi (~ 3.1415926535897932)
+### math:EULER -> the euler constant (~ 2.178)
+### math:PI -> Pi (~ 3.1415926535897932)
